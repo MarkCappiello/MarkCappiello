@@ -10,4 +10,4 @@ Learning outcomes for the program
 
 5. Communicate insights gained via visualization and analytics to a broad range of audiences (including project sponsors and technical team leads) Using data to tell a story to make it easier for various stakeholders to understand and make sense of data and emphasize important findings.
 
-Apply ethics in the development, use and evaluation of data and predictive models (e.g., fairness, bias, transparency, privacy) Use data responsibly. Make sure data is unbiased, and accurate. And respect people’s privacy.
+6. Apply ethics in the development, use and evaluation of data and predictive models (e.g., fairness, bias, transparency, privacy) Use data responsibly. Make sure data is unbiased, and accurate. And respect people’s privacy.
