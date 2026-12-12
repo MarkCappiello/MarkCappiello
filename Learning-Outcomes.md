@@ -12,11 +12,7 @@ Take data and transform it into information that people can understand and use t
 4.	Use programming languages such as R and Python to support the generation of actionable insight
 Use tools like Python and R to help find patterns in data that can be used to justify decisions. With Python and R, data scientists can clean and analyze data in order to develop statistical and machine learning models so that they can understand data and translate your findings into a strategy.
 
-5.	Communicate insights gained via visualization and analytics to a broad range of audiences (including project sponsors and technical team leads)
+5.	Communicate insights gained via visualization and analytics to a broad range of audiences (including project sponsors and technical team leads) Using data to tell a story to make it easier for various stakeholders to understand and make sense of data and emphasize important findings.
 
-Using data to tell a story to make it easier for various stakeholders to understand and make sense of data and emphasize important findings.
-
-6.	Apply ethics in the development, use and evaluation of data and predictive models (e.g., fairness, bias, transparency, privacy)
-
-Use data responsibly. Make sure data is unbiased, and accurate. And respect people’s privacy.
+6.	Apply ethics in the development, use and evaluation of data and predictive models (e.g., fairness, bias, transparency, privacy) Use data responsibly. Make sure data is unbiased, and accurate. And respect people’s privacy.
 
