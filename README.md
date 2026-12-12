@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**MarkCappiello/MarkCappiello** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mark Cappiello
 
-Here are some ideas to get you started:
+## About Me
+MS in Applied Data Science at Syracuse University,
+with a concentration in Business Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Experienced financial services professional with
+an interest in applying data science, machine learning,
+and predictive analytics to financial and business problems.
+
+## Education
+- Syracuse University – MS in Applied Data Science
+- University of Chicago – Machine Learning for Finance
+  (Online Course)
+
+## Technical Skills
+- Python, R, SQL
+- Pandas, NumPy, Scikit-learn
+- Apache Spark and PySpark
+- Tableau
+- Machine Learning
+- Time Series Forecasting
+- Financial Analytics
+
+## Featured Projects
+- Credit Risk and Default Prediction
+- Financial Time Series Forecasting
+- NYC Motor Vehicle Collision Analysis
+- Business Profitability Analysis
+
+## Areas of Interest
+- Financial Analytics
+- Portfolio Management
+- Predictive Modeling
+- Risk Management
+- Business Intelligence
+
+## Connect With Me
+[LinkedIn](https://www.linkedin.com/in/mark-cappiello-2011062a/)
+
