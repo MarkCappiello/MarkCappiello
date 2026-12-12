@@ -36,9 +36,9 @@ outcomes and their relationship to my academic projects.
 -->
 ### 2. Project Descriptions
 
-- [Credit Risk Analysis](Projects/Credit-Risk-Analysis.md)
-- [NYC Vision Zero](Projects/NYC-Vision-Zero.md)
-- [Business Profitability Analysis](Projects/Business-Profitability.md)
+- [IST-687 Intro to DataScience](Projects/IST-687.docx)
+- [IST-707 Applied Machine Learning](Projects/IST-707.docx)
+- [IST-737](Projects/IST-737.docx)
 
 ### [3. Recorded Video Presentation](Video-Presentation.md)
 A brief video summarizing my graduate program experience
