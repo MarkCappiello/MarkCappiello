@@ -24,25 +24,25 @@ techniques to real-world business problems.
 
 ## Portfolio Navigation
 
-### [1. Program Overview](Overview.md)
+### [Program Overview](Overview.md)
 Program learning outcomes, project summaries, and an
 explanation of how I achieved each learning outcome.
 
-### [2. Learning Outcomes](Learning-Outcomes.md)
+<!-- ### [2. Learning Outcomes](Learning-Outcomes.md)
 A detailed description of the six program learning
 outcomes and their relationship to my academic projects.
-
-### 3. Project Descriptions
+-->
+### 2. Project Descriptions
 
 - [Credit Risk Analysis](Projects/Credit-Risk-Analysis.md)
 - [NYC Vision Zero](Projects/NYC-Vision-Zero.md)
 - [Business Profitability Analysis](Projects/Business-Profitability.md)
 
-### [4. Recorded Video Presentation](Video-Presentation.md)
+### [3. Recorded Video Presentation](Video-Presentation.md)
 A brief video summarizing my graduate program experience
 and educational accomplishments.
 
-### [5. Reflective Blog Post](Blog-Post.md)
+### [4. Reflective Blog Post](Blog-Post.md)
 A comprehensive reflection on my experiences, challenges,
 accomplishments, and professional development throughout
 the program.
