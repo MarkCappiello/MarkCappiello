@@ -28,8 +28,7 @@ techniques to real-world business problems.
 
 - [Learning Outcomes](Overview/Learning-Outcomes.md)
 - [High level portfolio project descriptions](Overview/Project-descriptions.md)
-Program learning outcomes, project summaries, and an
-explanation of how I achieved each learning outcome.
+- [How projects achieved learning outcomes](Overview/Achieved-Outcomes.md)
 
 <!-- ### [2. Learning Outcomes](Learning-Outcomes.md)
 A detailed description of the six program learning
