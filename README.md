@@ -1,40 +1,53 @@
 
 # Mark Cappiello
+## Applied Data Science ePortfolio
 
-## About Me
-MS in Applied Data Science at Syracuse University,
-with a concentration in Business Analytics.
+**Syracuse University – School of Information Studies**
 
-Experienced financial services professional with
-an interest in applying data science, machine learning,
-and predictive analytics to financial and business problems.
+Master of Science in Applied Data Science  
+Concentration: Business Analytics  
+December 2026
 
-## Education
-- Syracuse University – MS in Applied Data Science
-- University of Chicago – Machine Learning for Finance
-  (Online Course)
+---
 
-## Technical Skills
-- Python, R, SQL
-- Pandas, NumPy, Scikit-learn
-- Apache Spark and PySpark
-- Tableau
-- Machine Learning
-- Time Series Forecasting
-- Financial Analytics
+## Welcome
 
-## Featured Projects
-- Credit Risk and Default Prediction
-- Financial Time Series Forecasting
-- NYC Motor Vehicle Collision Analysis
-- Business Profitability Analysis
+This ePortfolio showcases the knowledge, technical skills,
+and practical experience I acquired throughout my graduate
+studies at Syracuse University.
 
-## Areas of Interest
-- Financial Analytics
-- Portfolio Management
-- Predictive Modeling
-- Risk Management
-- Business Intelligence
+The portfolio demonstrates my ability to apply data science,
+machine learning, statistical analysis, and visualization
+techniques to real-world business problems.
+
+---
+
+## Portfolio Navigation
+
+### [1. Program Overview](Overview.md)
+Program learning outcomes, project summaries, and an
+explanation of how I achieved each learning outcome.
+
+### [2. Learning Outcomes](Learning-Outcomes.md)
+A detailed description of the six program learning
+outcomes and their relationship to my academic projects.
+
+### 3. Project Descriptions
+
+- [Credit Risk Analysis](Projects/Credit-Risk-Analysis.md)
+- [NYC Vision Zero](Projects/NYC-Vision-Zero.md)
+- [Business Profitability Analysis](Projects/Business-Profitability.md)
+
+### [4. Recorded Video Presentation](Video-Presentation.md)
+A brief video summarizing my graduate program experience
+and educational accomplishments.
+
+### [5. Reflective Blog Post](Blog-Post.md)
+A comprehensive reflection on my experiences, challenges,
+accomplishments, and professional development throughout
+the program.
+
+---
 
 ## Connect With Me
 [LinkedIn](https://www.linkedin.com/in/mark-cappiello-2011062a/)
