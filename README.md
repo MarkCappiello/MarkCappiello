@@ -24,7 +24,7 @@ techniques to real-world business problems.
 
 ## Portfolio Navigation
 
-### [Program Overview](Overview/Overview.md)
+### [Program Overview](Overview/Learning-Outcomes.md)
 Program learning outcomes, project summaries, and an
 explanation of how I achieved each learning outcome.
 
