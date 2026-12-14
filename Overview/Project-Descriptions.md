@@ -1,1 +1,1 @@
-
+For my Introduction to Data Science course, IST-687, I worked as part of a team on a project where we chose LendingClub Loan Data Analysis. Together we performed statistical analysis, data visualization, and machine learning techniques on a real-world financial company’s problem involving credit risk and loan repayment.  The data set was available on Kaggel and contained 9578 loan records from 2007to 2010. 
