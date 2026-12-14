@@ -36,9 +36,9 @@ outcomes and their relationship to my academic projects.
 -->
 ### 2. Project Descriptions
 
-- [IST-687 Intro to DataScience](Projects/IST-687.docx)
-- [IST-707 Applied Machine Learning](Projects/IST-707.docx)
-- [IST-737](Projects/IST-737.docx)
+- [IST-687 Intro to DataScience - Loan Data](Projects/IST-687.md)
+- [IST-707 Applied Machine Learning - Wine ratings](Projects/IST-707.md)
+- [IST-737 Visual Analytic Dashboards - eCommerce Data](Projects/IST-737.md)
 
 ### [3. Recorded Video Presentation](Video-Presentation.md)
 A brief video summarizing my graduate program experience
