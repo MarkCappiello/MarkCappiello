@@ -40,7 +40,7 @@ outcomes and their relationship to my academic projects.
 - [IST-707 Applied Machine Learning - Wine Quality Ratings](Projects/WineQuality.md)
 - [IST-737 Visual Analytic Dashboards - eCommerce Data](Projects/EcommerceDashboard.md)
 
-### [3. Recorded Video Presentation](Video-Presentation.md)
+### [3. Recorded Video Presentation](Video.md)
 A brief video summarizing my graduate program experience
 and educational accomplishments.
 
