@@ -24,7 +24,7 @@ techniques to real-world business problems.
 
 ## Portfolio Navigation
 
-### 1. Program Overview
+### 1. Syracuse MS Applied Data Science - Program Overview
 
 - [Learning Outcomes](Overview/Learning-Outcomes.md)
 - [High level portfolio project descriptions](Overview/Project-Descriptions.md)
